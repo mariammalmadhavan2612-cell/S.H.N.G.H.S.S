@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHNGHSS | S.H.N. Girls Higher Secondary School, Sivakasi</title>
+  <meta name="description" content="Official website of S.H.N. Girls Higher Secondary School, Sivakasi (SHNGHSS) - Empowering young women through academic excellence, values, and holistic education (Classes VI to XII)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #1b3b6f;       /* Deep Academic Navy */
+      --primary-dark: #11264a;
+      --accent: #d97706;        /* Warm Gold / Amber */
+      --accent-light: #fef3c7;
+      --teal: #0f766e;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3 {
+      font-family: "Merriweather", Georgia, serif;
+      color: var(--primary-dark);
+      line-height: 1.25;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: var(--accent-light);
+      color: #92400e;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Top Utility Bar */
+    .topbar {
+      background: var(--primary-dark);
+      color: #e2e8f0;
+      font-size: 0.84rem;
+      padding: 8px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .topbar-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .topbar-items span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: var(--surface);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-crest {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1rem;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .brand-text p {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      align-items: center;
+      gap: 24px;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 9px 18px;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--primary-dark);
+    }
+
+    /* Notice Ticker */
+    .ticker-wrap {
+      background: #fffbeb;
+      border-bottom: 1px solid #fde68a;
+      padding: 10px 0;
+      font-size: 0.9rem;
+    }
+
+    .ticker-inner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .ticker-badge {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .ticker-text {
+      color: #78350f;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(125deg, #0f2547 0%, #1b3b6f 55%, #164e63 100%);
+      color: #ffffff;
+      padding: 84px 0 96px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(217, 119, 6, 0.25), transparent 70%);
+      top: -100px;
+      right: -80px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      color: #fde68a;
+    }
+
+    .hero h2 {
+      color: #ffffff;
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #e2e8f0;
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #b45309;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .hero-card h3 {
+      color: #fde68a;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.05rem;
+      margin-bottom: 18px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .stat-box {
+      background: rgba(15, 23, 42, 0.35);
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.5rem;
+      color: #ffffff;
+    }
+
+    .stat-box span {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+
+    /* About & Principal Message */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .values-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .value-item {
+      background: var(--bg);
+      padding: 14px;
+      border-radius: 10px;
+      border-left: 4px solid var(--primary);
+    }
+
+    .value-item strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+    }
+
+    .value-item span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .principal-box {
+      background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+    }
+
+    .principal-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .avatar-placeholder {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #334155;
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      margin: 14px 0;
+    }
+
+    /* Academics Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .academic-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+    }
+
+    .academic-card ul {
+      margin-top: 12px;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .academic-card li {
+      margin-bottom: 6px;
+    }
+
+    /* Facilities Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .facility-card {
+      transition: transform 0.2s ease;
+    }
+
+    .facility-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .icon-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      font-size: 1.3rem;
+    }
+
+    .facility-card h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .facility-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Notice Board & Events */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 30px;
+    }
+
+    .notice-filter {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 6px 14px;
+      font-size: 0.82rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .filter-btn.active {
+      background: var(--primary-dark);
+      color: #fff;
+      border-color: var(--primary-dark);
+    }
+
+    .notice-item {
+      display: flex;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .notice-item:last-child {
+      border-bottom: none;
+    }
+
+    .date-box {
+      min-width: 56px;
+      height: 56px;
+      border-radius: 10px;
+      background: var(--accent-light);
+      color: #92400e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .date-box span {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+    }
+
+    .notice-content h4 {
+      font-size: 0.98rem;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .notice-content p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Gallery Placeholders */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .gallery-item {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-thumb {
+      height: 165px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-align: center;
+      padding: 16px;
+    }
+
+    .g1 { background: linear-gradient(135deg, #1b3b6f, #2563eb); }
+    .g2 { background: linear-gradient(135deg, #0f766e, #14b8a6); }
+    .g3 { background: linear-gradient(135deg, #b45309, #f59e0b); }
+    .g4 { background: linear-gradient(135deg, #4338ca, #6366f1); }
+
+    .gallery-caption {
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+    }
+
+    /* Admissions Form & Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 32px;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .info-row strong {
+      display: block;
+      color: var(--primary-dark);
+      font-size: 0.95rem;
+    }
+
+    .info-row p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: #fff;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: 2px solid rgba(27, 59, 111, 0.2);
+      border-color: var(--primary);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-status {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .form-status.success {
+      display: block;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #cbd5e1;
+      padding: 52px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    footer h3 {
+      color: #ffffff;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer li {
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    footer a:hover {
+      color: #fde68a;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero-grid,
+      .about-grid,
+      .split-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--surface);
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      nav ul.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .values-list,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <span>📍 Sivakasi, Virudhunagar District, Tamil Nadu - 626123</span>
+        <span>🏫 UDISE: 33260910537</span>
+      </div>
+      <div class="topbar-items">
+        <span>🕒 Mon – Fri: 9:00 AM – 4:15 PM</span>
+        <span>✉️ [office@shnghss.edu.in]</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-crest">SHN</div>
+        <div class="brand-text">
+          <h1>SHNGHSS, Sivakasi</h1>
+          <p>S.H.N. Girls Higher Secondary School</p>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+        ☰ Menu
+      </button>
+
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#admissions" class="nav-cta">Admissions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Latest Circular Ticker -->
+  <div class="ticker-wrap">
+    <div class="container ticker-inner">
+      <span class="ticker-badge">Notice</span>
+      <div class="ticker-text">
+        Admissions Inquiry Open for Classes VI to XI (Academic Year 2026–2027) • Annual Science Exhibition & Parent-Teacher Meeting updates available below.
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-pill">Empowering Young Women Since the 1950s • Sivakasi</span>
+        <h2>Excellence in Education, Character &amp; Leadership</h2>
+        <p>
+          Welcome to <strong>S.H.N. Girls Higher Secondary School (SHNGHSS), Sivakasi</strong> — a premier government-aided institution dedicated to nurturing confident, knowledgeable, and socially responsible young women from Classes VI to XII under the Tamil Nadu State Board.
+        </p>
+        <div class="hero-actions">
+          <a href="#admissions" class="btn btn-primary">Apply / Admission Inquiry</a>
+          <a href="#academics" class="btn btn-outline">Explore Academics</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>School at a Glance</h3>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <strong>VI – XII</strong>
+            <span>Classes Offered</span>
+          </div>
+          <div class="stat-box">
+            <strong>2,200+</strong>
+            <span>Girl Students</span>
+          </div>
+          <div class="stat-box">
+            <strong>75+</strong>
+            <span>Dedicated Teachers</span>
+          </div>
+          <div class="stat-box">
+            <strong>TN Board</strong>
+            <span>State Board Curriculum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Heritage</span>
+        <h2>About S.H.N. Girls Higher Secondary School</h2>
+        <p>Shaping generations of learners in Sivakasi with strong academic foundations, discipline, and compassion.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="card">
+          <h3>Vision &amp; Mission</h3>
+          <p style="margin-top: 10px; color: var(--muted);">
+            Our mission is to provide accessible, high-quality secondary and higher secondary education for girls in and around Sivakasi. Through dedicated teaching, digital learning tools, and vibrant co-curricular activities, we prepare students for higher education, competitive careers, and lifelong learning.
+          </p>
+
+          <div class="values-list">
+            <div class="value-item">
+              <strong>Academic Rigor</strong>
+              <span>Focused mentoring for SSLC &amp; HSC board excellence.</span>
+            </div>
+            <div class="value-item">
+              <strong>Safe Environment</strong>
+              <span>Supportive, inclusive campus exclusively for girls.</span>
+            </div>
+            <div class="value-item">
+              <strong>Holistic Growth</strong>
+              <span>NSS, NCC, sports, science clubs, and arts programs.</span>
+            </div>
+            <div class="value-item">
+              <strong>Values &amp; Ethics</strong>
+              <span>Building integrity, confidence, and civic responsibility.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card principal-box">
+          <div class="principal-header">
+            <div class="avatar-placeholder">HM</div>
+            <div>
+              <h3 style="font-size: 1.1rem; font-family: 'Plus Jakarta Sans', sans-serif;">Headmistress's Desk</h3>
+              <p style="font-size: 0.85rem; color: var(--muted);">[Name of Headmistress], M.Sc., M.Ed.</p>
+            </div>
+          </div>
+          <blockquote class="quote">
+            “Educating a girl empowers an entire community. At SHNGHSS, every student is encouraged to dream boldly, think critically, and lead with kindness.”
+          </blockquote>
+          <p style="font-size: 0.92rem; color: var(--muted);">
+            We partner closely with parents and alumni to ensure every student receives personal guidance, career awareness, and encouragement to excel in academics and beyond.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics Section -->
+  <section class="section" id="academics" style="background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curriculum</span>
+        <h2>Academic Programs (Classes VI – XII)</h2>
+        <p>Following the Tamil Nadu State Board syllabus with structured coaching, laboratory practice, and smart-classroom instruction.</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="middle">Middle School (VI – VIII)</button>
+        <button class="tab-btn" data-tab="high">High School / SSLC (IX – X)</button>
+        <button class="tab-btn" data-tab="hsc">Higher Secondary / HSC (XI – XII)</button>
+      </div>
+
+      <!-- Tab 1 -->
+      <div class="tab-panel active" id="middle">
+        <div class="card academic-card">
+          <h3>Foundational Languages</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Building strong reading, writing, and communication fluency.</p>
+          <ul>
+            <li>Tamil &amp; English Proficiency</li>
+            <li>Reading Corner &amp; Book Bank Access</li>
+            <li>Elocution, Essay &amp; Storytelling Clubs</li>
+          </ul>
+        </div>
+        <div class="card academic-card">
+          <h3>STEM Foundations</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Hands-on curiosity in Mathematics and General Science.</p>
+          <ul>
+            <li>Activity-based Mathematics</li>
+            <li>Practical Science Demonstrations</li>
+            <li>Digital Board &amp; Audio-Visual Lessons</li>
+          </ul>
+        </div>
+        <div class="card academic-card">
+          <h3>Social &amp; Life Skills</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Understanding history, geography, civics, and wellness.</p>
+          <ul>
+            <li>History, Civics &amp; Geography</li>
+            <li>Physical Education &amp; Yoga</li>
+            <li>Environmental &amp; Eco-Club Projects</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab 2 -->
+      <div class="tab-panel" id="high">
+        <div class="card academic-card">
+          <h3>SSLC Core Subjects</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Structured preparation for Class X State Board Examinations.</p>
+          <ul>
+            <li>Tamil, English &amp; Mathematics</li>
+            <li>Physics, Chemistry &amp; Biology</li>
+            <li>History, Geography, Civics &amp; Economics</li>
+          </ul>
+        </div>
+        <div class="card academic-card">
+          <h3>Board Exam Readiness</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Consistent assessment and supportive remedial sessions.</p>
+          <ul>
+            <li>Weekly Unit &amp; Slip Tests</li>
+            <li>Previous-Year Question Paper Practice</li>
+            <li>Individual Student Progress Counseling</li>
+          </ul>
+        </div>
+        <div class="card academic-card">
+          <h3>Career &amp; Stream Guidance</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Helping students choose the right Higher Secondary stream.</p>
+          <ul>
+            <li>Aptitude &amp; Stream Orientation Workshops</li>
+            <li>Science Talent &amp; Olympiad Mentoring</li>
+            <li>Scholarship Awareness (NMMS / NTSE)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab 3 -->
+      <div class="tab-panel" id="hsc">
+        <div class="card academic-card">
+          <h3>Science Group (Maths / Bio / CS)</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Pathway to Medicine, Engineering, IT &amp; Research.</p>
+          <ul>
+            <li>Physics, Chemistry, Mathematics, Biology</li>
+            <li>Physics, Chemistry, Mathematics, Computer Science</li>
+            <li>Dedicated Practical Lab Sessions &amp; NEET/JEE Orientation</li>
+          </ul>
+        </div>
+        <div class="card academic-card">
+          <h3>Commerce &amp; Accountancy Group</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Pathway to CA, Banking, Management &amp; Finance.</p>
+          <ul>
+            <li>Accountancy, Commerce &amp; Economics</li>
+            <li>Computer Applications / Business Mathematics</li>
+            <li>Tally &amp; Financial Literacy Workshops</li>
+          </ul>
+        </div>
+        <div class="card academic-card">
+          <h3>Skill &amp; Higher Ed Support</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Preparing students for college admissions &amp; scholarships.</p>
+          <ul>
+            <li>Pudhumai Penn &amp; State Scholarship Guidance</li>
+            <li>College Application &amp; Career Counseling</li>
+            <li>Mock Exams &amp; Intensive Revision Camps</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section class="section" id="facilities">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Campus Infrastructure</span>
+        <h2>Facilities for Holistic Learning</h2>
+        <p>Over 65 classrooms supported by modern learning resources, laboratories, and student welfare amenities.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card facility-card">
+          <div class="icon-badge">🔬</div>
+          <h3>Science &amp; Computer Labs</h3>
+          <p>Well-equipped Physics, Chemistry, Biology, and Computer Science laboratories for practical experiments and coding skills.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon-badge">📚</div>
+          <h3>Library &amp; Book Bank</h3>
+          <p>Extensive collection of reference books, textbooks, competitive exam guides, and daily reading corners for all classes.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon-badge">💻</div>
+          <h3>Smart Classrooms</h3>
+          <p>Digital boards and audio-visual learning aids that make complex concepts interactive and engaging.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon-badge">🏅</div>
+          <h3>Sports, NSS &amp; Guides</h3>
+          <p>Active participation in athletics, Kho-Kho, Kabaddi, National Service Scheme (NSS), and Bharath Scouts &amp; Guides.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon-badge">💧</div>
+          <h3>Safe &amp; Hygienic Campus</h3>
+          <p>Secure walled campus, purified drinking water, clean sanitation facilities, and periodic health check-up camps.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon-badge">🎓</div>
+          <h3>Scholarship &amp; Welfare Cell</h3>
+          <p>Dedicated assistance for government scholarships, free textbooks, uniforms, bicycles, and welfare schemes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notices & Events Section -->
+  <section class="section" id="notices" style="background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Updates</span>
+        <h2>Notice Board &amp; Campus Events</h2>
+        <p>Stay informed with the latest circulars, examination schedules, and school activities.</p>
+      </div>
+
+      <div class="split-grid">
+        <!-- Notice Board -->
+        <div class="card">
+          <h3 style="margin-bottom: 14px; font-family: 'Plus Jakarta Sans', sans-serif;">Latest Circulars</h3>
+          <div class="notice-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="admission">Admissions</button>
+            <button class="filter-btn" data-filter="exam">Exams</button>
+            <button class="filter-btn" data-filter="event">Events</button>
+          </div>
+
+          <div id="noticeList">
+            <div class="notice-item" data-category="admission">
+              <div class="date-box">15<span>Nov</span></div>
+              <div class="notice-content">
+                <h4>Admission Inquiry Desk Open (2026–2027)</h4>
+                <p>Parents seeking admission for Classes VI to XI can submit inquiries online or visit the school office on working days.</p>
+              </div>
+            </div>
+
+            <div class="notice-item" data-category="exam">
+              <div class="date-box">22<span>Nov</span></div>
+              <div class="notice-content">
+                <h4>Half-Yearly Examination Timetable</h4>
+                <p>Class X and XII revision schedule and practical lab dates have been circulated to respective class teachers.</p>
+              </div>
+            </div>
+
+            <div class="notice-item" data-category="event">
+              <div class="date-box">04<span>Dec</span></div>
+              <div class="notice-content">
+                <h4>Annual Science &amp; Innovation Expo</h4>
+                <p>Students from Classes VI–XI will showcase STEM models and environmental projects in the main auditorium.</p>
+              </div>
+            </div>
+
+            <div class="notice-item" data-category="event">
+              <div class="date-box">12<span>Dec</span></div>
+              <div class="notice-content">
+                <h4>Health &amp; Wellness Awareness Camp</h4>
+                <p>Special medical screening and nutrition awareness session organized in collaboration with local health volunteers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daily Schedule & Quick Downloads -->
+        <div class="card">
+          <h3 style="margin-bottom: 14px; font-family: 'Plus Jakarta Sans', sans-serif;">School Timings &amp; Quick Info</h3>
+          <div style="background: var(--bg); padding: 16px; border-radius: 10px; margin-bottom: 18px;">
+            <p style="font-size: 0.92rem; margin-bottom: 8px;"><strong>Morning Assembly:</strong> 9:00 AM – 9:15 AM</p>
+            <p style="font-size: 0.92rem; margin-bottom: 8px;"><strong>Forenoon Sessions:</strong> 9:15 AM – 12:30 PM</p>
+            <p style="font-size: 0.92rem; margin-bottom: 8px;"><strong>Lunch Break:</strong> 12:30 PM – 1:15 PM</p>
+            <p style="font-size: 0.92rem;"><strong>Afternoon Sessions:</strong> 1:15 PM – 4:15 PM</p>
+          </div>
+
+          <h4 style="font-size: 0.96rem; margin-bottom: 10px; color: var(--primary-dark);">Documents Required for Admission</h4>
+          <ul style="padding-left: 18px; color: var(--muted); font-size: 0.9rem;">
+            <li style="margin-bottom: 6px;">Transfer Certificate (TC) &amp; EMIS Number</li>
+            <li style="margin-bottom: 6px;">Birth Certificate Copy &amp; Aadhaar Card Copy</li>
+            <li style="margin-bottom: 6px;">Previous Class Marksheet / Report Card</li>
+            <li style="margin-bottom: 6px;">Community Certificate (if applicable)</li>
+            <li>2 Passport-Size Photographs of the Student</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Campus Life</span>
+        <h2>Moments at SHNGHSS</h2>
+        <p>Replace these colorful cards with your actual school photographs inside the HTML code.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="gallery-thumb g1">Main Academic Block<br />(Add Campus Photo)</div>
+          <div class="gallery-caption">Morning Prayer &amp; Campus Assembly</div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb g2">Science &amp; Computer Lab<br />(Add Lab Photo)</div>
+          <div class="gallery-caption">Hands-on STEM Experiments</div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb g3">Annual Day &amp; Cultural<br />(Add Event Photo)</div>
+          <div class="gallery-caption">Cultural Programs &amp; Prize Distribution</div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb g4">Sports &amp; NSS Camp<br />(Add Sports Photo)</div>
+          <div class="gallery-caption">District Athletics &amp; NSS Activities</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions & Contact Section -->
+  <section class="section" id="admissions" style="background: #ffffff; border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2>Admissions Inquiry &amp; Contact</h2>
+        <p>Have a question about admissions, academic streams, or school activities? Reach out to our office.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3 style="margin-bottom: 20px; font-family: 'Plus Jakarta Sans', sans-serif;">School Office Details</h3>
+
+          <div class="info-row">
+            <div>📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>S.H.N. Girls Higher Secondary School,<br />Sivakasi, Virudhunagar District,<br />Tamil Nadu – 626123</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div>📞</div>
+            <div>
+              <strong>Office Phone</strong>
+              <p>+91 4562 232676 / [Add Mobile Number]</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div>✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>[office@shnghss.edu.in]</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div>🕒</div>
+            <div>
+              <strong>Office Visiting Hours</strong>
+              <p>Monday to Friday: 9:30 AM – 4:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom: 18px; font-family: 'Plus Jakarta Sans', sans-serif;">Online Admission Inquiry Form</h3>
+          <form id="admissionForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentName">Student Full Name *</label>
+                <input type="text" id="studentName" required placeholder="e.g., Divya S." />
+              </div>
+              <div class="form-group">
+                <label for="parentName">Parent / Guardian Name *</label>
+                <input type="text" id="parentName" required placeholder="e.g., Selvamani R." />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Parent Mobile Number *</label>
+                <input type="tel" id="phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number" />
+              </div>
+              <div class="form-group">
+                <label for="classApplying">Class Applying For *</label>
+                <select id="classApplying" required>
+                  <option value="">-- Select Class --</option>
+                  <option value="Class VI">Class VI</option>
+                  <option value="Class VII">Class VII</option>
+                  <option value="Class VIII">Class VIII</option>
+                  <option value="Class IX">Class IX</option>
+                  <option value="Class XI - Science">Class XI (Science)</option>
+                  <option value="Class XI - Commerce">Class XI (Commerce)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Previous School / Questions</label>
+              <textarea id="message" rows="3" placeholder="Mention previous school name or any specific query..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Admission Inquiry</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>S.H.N. Girls Higher Secondary School</h3>
+          <p style="font-size: 0.9rem; line-height: 1.7;">
+            A trusted center for girls' education in Sivakasi, Virudhunagar District, dedicated to academic excellence, discipline, and empowering future leaders.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#about">About SHNGHSS</a></li>
+            <li><a href="#academics">Academics (VI–XII)</a></li>
+            <li><a href="#facilities">Campus Facilities</a></li>
+            <li><a href="#notices">Notice Board</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Important Portals</h3>
+          <ul>
+            <li><a href="https://tnschools.gov.in/" target="_blank" rel="noopener">TN School Education Dept.</a></li>
+            <li><a href="https://www.dge.tn.gov.in/" target="_blank" rel="noopener">TN Directorate of Govt Exams</a></li>
+            <li><a href="#admissions">Contact School Office</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> S.H.N. Girls Higher Secondary School, Sivakasi (SHNGHSS). All rights reserved.</span>
+        <span>Designed for SHNGHSS Sivakasi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile Navigation Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+      navMenu.classList.toggle("open");
+    });
+
+    // Close mobile menu when a link is clicked
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("open");
+      });
+    });
+
+    // Academic Tabs Switching
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-tab");
+
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        tabPanels.forEach((p) => p.classList.remove("active"));
+
+        btn.classList.add("active");
+        document.getElementById(target).classList.add("active");
+      });
+    });
+
+    // Notice Board Category Filter
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const noticeItems = document.querySelectorAll(".notice-item");
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.getAttribute("data-filter");
+
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        noticeItems.forEach((item) => {
+          const category = item.getAttribute("data-category");
+          item.style.display = (filter === "all" || category === filter) ? "flex" : "none";
+        });
+      });
+    });
+
+    // Admission Inquiry Form Handling (Client-side Demo)
+    const admissionForm = document.getElementById("admissionForm");
+    const formStatus = document.getElementById("formStatus");
+
+    admissionForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const studentName = document.getElementById("studentName").value.trim();
+      const classApplying = document.getElementById("classApplying").value;
+
+      formStatus.className = "form-status success";
+      formStatus.textContent = `Thank you! An admission inquiry for ${studentName} (${classApplying}) has been recorded. Note: To receive these submissions online, connect this form to Google Forms, Formspree, or your school server.`;
+
+      admissionForm.reset();
+    });
+  </script>
+</body>
+</html>
